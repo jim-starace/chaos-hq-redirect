@@ -12,7 +12,5 @@ destination. `404.html` handles direct visits to deep links. The inline script
 preserves the path, query, and fragment. The pages also have a timed redirect
 and a clickable link.
 
-`redirect.template.html` is retained for Quick Tunnel rollback.
-
 The host-side source and operations guide live in the local `ai-server` and
 `chaos-hq` workspaces. This repository contains only public redirect files.
